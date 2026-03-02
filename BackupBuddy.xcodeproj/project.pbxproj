@@ -1,0 +1,453 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A01B23C400000001 /* BackupBuddyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400000010 /* BackupBuddyApp.swift */; };
+		A01B23C400002001 /* BackupProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001001 /* BackupProfile.swift */; };
+		A01B23C400002002 /* BackupState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001002 /* BackupState.swift */; };
+		A01B23C400002003 /* BackupProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001003 /* BackupProgress.swift */; };
+		A01B23C400002004 /* BackupError.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001004 /* BackupError.swift */; };
+		A01B23C400002005 /* BackupRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001005 /* BackupRecord.swift */; };
+		A01B23C400002006 /* BackupManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001006 /* BackupManifest.swift */; };
+		A01B23C400002007 /* ProfileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001007 /* ProfileStore.swift */; };
+		A01B23C400002008 /* HistoryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001008 /* HistoryStore.swift */; };
+		A01B23C400002009 /* DiskMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001009 /* DiskMonitor.swift */; };
+		A01B23C40000200A /* RsyncProcess.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C40000100A /* RsyncProcess.swift */; };
+		A01B23C40000200B /* BackupEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C40000100B /* BackupEngine.swift */; };
+		A01B23C40000200C /* BackupScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C40000100C /* BackupScheduler.swift */; };
+		A01B23C40000200D /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C40000100D /* AppViewModel.swift */; };
+		A01B23C40000200E /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C40000100E /* MenuBarView.swift */; };
+		A01B23C40000200F /* ProfileRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C40000100F /* ProfileRowView.swift */; };
+		A01B23C400002010 /* ProgressRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001010 /* ProgressRowView.swift */; };
+		A01B23C400002011 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001011 /* SettingsView.swift */; };
+		A01B23C400002012 /* ProfileDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001012 /* ProfileDetailView.swift */; };
+		A01B23C400002013 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001013 /* HistoryView.swift */; };
+		A01B23C400002014 /* GeneralSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001014 /* GeneralSettingsView.swift */; };
+		A01B23C400002015 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001015 /* NotificationService.swift */; };
+		A01B23C400002016 /* DiskBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = A01B23C400001016 /* DiskBadge.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A01B23C400000010 /* BackupBuddyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupBuddyApp.swift; sourceTree = "<group>"; };
+		A01B23C400000011 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A01B23C400000012 /* BackupBuddy.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BackupBuddy.entitlements; sourceTree = "<group>"; };
+		A01B23C400000013 /* BackupBuddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BackupBuddy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A01B23C400001001 /* BackupProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupProfile.swift; sourceTree = "<group>"; };
+		A01B23C400001002 /* BackupState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupState.swift; sourceTree = "<group>"; };
+		A01B23C400001003 /* BackupProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupProgress.swift; sourceTree = "<group>"; };
+		A01B23C400001004 /* BackupError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupError.swift; sourceTree = "<group>"; };
+		A01B23C400001005 /* BackupRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupRecord.swift; sourceTree = "<group>"; };
+		A01B23C400001006 /* BackupManifest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupManifest.swift; sourceTree = "<group>"; };
+		A01B23C400001007 /* ProfileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileStore.swift; sourceTree = "<group>"; };
+		A01B23C400001008 /* HistoryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryStore.swift; sourceTree = "<group>"; };
+		A01B23C400001009 /* DiskMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiskMonitor.swift; sourceTree = "<group>"; };
+		A01B23C40000100A /* RsyncProcess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RsyncProcess.swift; sourceTree = "<group>"; };
+		A01B23C40000100B /* BackupEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupEngine.swift; sourceTree = "<group>"; };
+		A01B23C40000100C /* BackupScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupScheduler.swift; sourceTree = "<group>"; };
+		A01B23C40000100D /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		A01B23C40000100E /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		A01B23C40000100F /* ProfileRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileRowView.swift; sourceTree = "<group>"; };
+		A01B23C400001010 /* ProgressRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressRowView.swift; sourceTree = "<group>"; };
+		A01B23C400001011 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A01B23C400001012 /* ProfileDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileDetailView.swift; sourceTree = "<group>"; };
+		A01B23C400001013 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		A01B23C400001014 /* GeneralSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneralSettingsView.swift; sourceTree = "<group>"; };
+		A01B23C400001015 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		A01B23C400001016 /* DiskBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiskBadge.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A01B23C400000031 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A01B23C400000002 /* root */ = {
+			isa = PBXGroup;
+			children = (
+				A01B23C400000003 /* BackupBuddy */,
+				A01B23C400000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A01B23C400000003 /* BackupBuddy */ = {
+			isa = PBXGroup;
+			children = (
+				A01B23C400000010 /* BackupBuddyApp.swift */,
+				A01B23C400000005 /* Models */,
+				A01B23C400000006 /* Services */,
+				A01B23C400000007 /* Persistence */,
+				A01B23C400000008 /* ViewModels */,
+				A01B23C400000009 /* Views */,
+				A01B23C400000011 /* Info.plist */,
+				A01B23C400000012 /* BackupBuddy.entitlements */,
+			);
+			path = BackupBuddy;
+			sourceTree = "<group>";
+		};
+		A01B23C400000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A01B23C400000013 /* BackupBuddy.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A01B23C400000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A01B23C400001001 /* BackupProfile.swift */,
+				A01B23C400001002 /* BackupState.swift */,
+				A01B23C400001003 /* BackupProgress.swift */,
+				A01B23C400001004 /* BackupError.swift */,
+				A01B23C400001005 /* BackupRecord.swift */,
+				A01B23C400001006 /* BackupManifest.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A01B23C400000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A01B23C400001009 /* DiskMonitor.swift */,
+				A01B23C40000100A /* RsyncProcess.swift */,
+			A01B23C40000100B /* BackupEngine.swift */,
+			A01B23C40000100C /* BackupScheduler.swift */,
+			A01B23C400001015 /* NotificationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A01B23C400000007 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				A01B23C400001007 /* ProfileStore.swift */,
+				A01B23C400001008 /* HistoryStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		A01B23C400000008 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+			A01B23C40000100D /* AppViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A01B23C400000009 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A01B23C40000000C /* Components */,
+				A01B23C40000000A /* MenuBar */,
+				A01B23C40000000B /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A01B23C40000000C /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A01B23C400001016 /* DiskBadge.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A01B23C40000000A /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+			A01B23C40000100E /* MenuBarView.swift */,
+			A01B23C40000100F /* ProfileRowView.swift */,
+			A01B23C400001010 /* ProgressRowView.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		A01B23C40000000B /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+			A01B23C400001011 /* SettingsView.swift */,
+			A01B23C400001012 /* ProfileDetailView.swift */,
+			A01B23C400001013 /* HistoryView.swift */,
+			A01B23C400001014 /* GeneralSettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A01B23C400000040 /* BackupBuddy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A01B23C400000051 /* Build configuration list for PBXNativeTarget "BackupBuddy" */;
+			buildPhases = (
+				A01B23C400000030 /* Sources */,
+				A01B23C400000031 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BackupBuddy;
+			productName = BackupBuddy;
+			productReference = A01B23C400000013 /* BackupBuddy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A01B23C400000099 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+			};
+			buildConfigurationList = A01B23C400000050 /* Build configuration list for PBXProject "BackupBuddy" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A01B23C400000002;
+			productRefGroup = A01B23C400000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A01B23C400000040 /* BackupBuddy */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A01B23C400000030 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A01B23C400000001 /* BackupBuddyApp.swift in Sources */,
+				A01B23C400002001 /* BackupProfile.swift in Sources */,
+				A01B23C400002002 /* BackupState.swift in Sources */,
+				A01B23C400002003 /* BackupProgress.swift in Sources */,
+				A01B23C400002004 /* BackupError.swift in Sources */,
+				A01B23C400002005 /* BackupRecord.swift in Sources */,
+				A01B23C400002006 /* BackupManifest.swift in Sources */,
+				A01B23C400002007 /* ProfileStore.swift in Sources */,
+				A01B23C400002008 /* HistoryStore.swift in Sources */,
+				A01B23C400002009 /* DiskMonitor.swift in Sources */,
+				A01B23C40000200A /* RsyncProcess.swift in Sources */,
+				A01B23C40000200B /* BackupEngine.swift in Sources */,
+				A01B23C40000200C /* BackupScheduler.swift in Sources */,
+				A01B23C40000200D /* AppViewModel.swift in Sources */,
+				A01B23C40000200E /* MenuBarView.swift in Sources */,
+				A01B23C40000200F /* ProfileRowView.swift in Sources */,
+				A01B23C400002010 /* ProgressRowView.swift in Sources */,
+				A01B23C400002011 /* SettingsView.swift in Sources */,
+				A01B23C400002012 /* ProfileDetailView.swift in Sources */,
+				A01B23C400002013 /* HistoryView.swift in Sources */,
+				A01B23C400002014 /* GeneralSettingsView.swift in Sources */,
+				A01B23C400002015 /* NotificationService.swift in Sources */,
+				A01B23C400002016 /* DiskBadge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A01B23C400000060 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A01B23C400000061 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A01B23C400000062 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BackupBuddy/BackupBuddy.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = BackupBuddy/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.matthieucousin.BackupBuddy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A01B23C400000063 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BackupBuddy/BackupBuddy.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = BackupBuddy/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.matthieucousin.BackupBuddy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A01B23C400000050 /* Build configuration list for PBXProject "BackupBuddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A01B23C400000060 /* Debug */,
+				A01B23C400000061 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A01B23C400000051 /* Build configuration list for PBXNativeTarget "BackupBuddy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A01B23C400000062 /* Debug */,
+				A01B23C400000063 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = A01B23C400000099 /* Project object */;
+}
